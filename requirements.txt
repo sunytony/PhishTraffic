@@ -1,0 +1,9 @@
+beautifulsoup4==4.12.3
+joblib==1.4.2
+lightgbm==4.5.0
+numpy==1.26.4
+pandas==2.2.3
+scapy==2.5.0
+scikit-learn==1.5.2
+scipy==1.11.4
+
