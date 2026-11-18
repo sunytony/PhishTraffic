@@ -1,9 +1,9 @@
 # Dataset
 
-The file phishtraffic_features.csv.gz contains 28,705 collected samples:
+The file phishtraffic_features.csv.gz contains 12,532 validated samples:
 
-- 16,861 legitimate samples;
-- 11,844 phishing samples;
+- 7,361 legitimate samples;
+- 5,171 phishing-feed-listed samples;
 - 19 URL features;
 - 21 content features; and
 - 102 traffic features.
@@ -19,6 +19,8 @@ The first four columns are:
 The remaining 142 columns are the extracted feature values. Empty feature
 cells are retained as missing values and are handled by the median imputation
 in train_model.py.
+
+These are the archived pages retained after the validation used in the paper.
 
 The dataset does not contain URLs, domains, filenames, HTML, HAR, PCAP, IP
 addresses, cookies, or local paths.

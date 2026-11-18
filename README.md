@@ -77,7 +77,7 @@ python phishtraffic/capture_pcap.py \
 
 ## Model training and prediction
 
-The repository includes the collected feature dataset in compressed CSV form.
+The repository includes the validated feature dataset in compressed CSV form.
 It contains pseudonymized identifiers, labels, source categories, site-group
 identifiers, and the 142 extracted features.
 
